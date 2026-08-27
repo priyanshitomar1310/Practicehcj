@@ -1,0 +1,7 @@
+body{
+    display: flex;
+    justify-content: center;
+    justify-self: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
