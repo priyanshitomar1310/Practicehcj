@@ -1,0 +1,23 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+div{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    height: 600px;
+    width: 700px;
+    border: 2px solid black;
+}
+button{
+    margin-top: 100px;
+    width: 150px;
+    height: 75px;
+    border-radius: 10%;
+}
+button:hover {
+    background-color: aqua;
+}
